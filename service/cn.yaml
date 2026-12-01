@@ -2,7 +2,7 @@
 # raw: https://raw.githubusercontent.com/0xHO/WhiteList/assets/service/cn.yaml
 # raw: https://cdn.jsdelivr.net/gh/0xHO/WhiteList@assets/service/cn.yaml
 # raw: https://ghproxy.com/https://raw.githubusercontent.com/0xHO/WhiteList/assets/service/cn.yaml
-# Update: Mon Nov 30 10:09:39 CST 2026
+# Update: Tue Dec  1 17:32:29 CST 2026
 payload:
    # ------ geolocation-cn ------>
    - DOMAIN,api.blipsandchitz.me
@@ -468,8 +468,6 @@ payload:
    - DOMAIN-SUFFIX,114piaowu.com
    - DOMAIN-SUFFIX,114shouji.com
    - DOMAIN-SUFFIX,119you.com
-   - DOMAIN-SUFFIX,123juzi.com
-   - DOMAIN-SUFFIX,123juzi.net
    - DOMAIN-SUFFIX,123u.com
    - DOMAIN-SUFFIX,1637.com
    - DOMAIN-SUFFIX,16888.com
@@ -1706,6 +1704,7 @@ payload:
    # ------ gitee ------>
    - DOMAIN-SUFFIX,gitee.com
    - DOMAIN-SUFFIX,gitee.io
+   - DOMAIN-SUFFIX,giteeusercontent.com
    # ------ pgyer ------>
    - DOMAIN-SUFFIX,pgyer.com
    - DOMAIN-SUFFIX,tracup.com
@@ -4516,6 +4515,9 @@ payload:
    - DOMAIN-SUFFIX,hailuoai.com
    - DOMAIN-SUFFIX,minimaxi.com
    - DOMAIN-SUFFIX,xingyeai.com
+   - DOMAIN-SUFFIX,chatterfly.tencent.com
+   - DOMAIN-SUFFIX,chatterflycdn.com
+   - DOMAIN-SUFFIX,workbuddy.host
    - DOMAIN-SUFFIX,hunyuan.tencent.com
    - DOMAIN-SUFFIX,yuanbao.tencent.com
    - DOMAIN-SUFFIX,yuanqi.tencent.com
@@ -5123,6 +5125,7 @@ payload:
    - DOMAIN-SUFFIX,alibabacloud.com.my
    - DOMAIN-SUFFIX,alibabacloud.com.sg
    - DOMAIN-SUFFIX,alibabacloud.com.tw
+   - DOMAIN-SUFFIX,alibabacloudsso.com
    - DOMAIN-SUFFIX,alicloud.com
    # ------ aligames ------>
    - DOMAIN-SUFFIX,aligames.com

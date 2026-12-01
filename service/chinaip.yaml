@@ -6,7 +6,7 @@
 # raw: https://raw.githubusercontent.com/0xHO/WhiteList/assets/service/chinaip.yaml
 # raw: https://cdn.jsdelivr.net/gh/0xHO/WhiteList@assets/service/chinaip.yaml
 # raw: https://ghproxy.com/https://raw.githubusercontent.com/0xHO/WhiteList/assets/service/chinaip.yaml
-# Update: 2026-11-30 10:09:24
+# Update: 2026-12-01 17:32:14
 payload:
    - IP-CIDR,1.0.1.0/24,no-resolve
    - IP-CIDR,1.0.2.0/23,no-resolve
@@ -8371,7 +8371,9 @@ payload:
    - IP-CIDR6,2406:840:feed::/48,no-resolve
    - IP-CIDR6,2406:840:fef2::/47,no-resolve
    - IP-CIDR6,2406:840:fef4::/46,no-resolve
-   - IP-CIDR6,2406:840:fef8::/45,no-resolve
+   - IP-CIDR6,2406:840:fef8::/46,no-resolve
+   - IP-CIDR6,2406:840:fefc::/47,no-resolve
+   - IP-CIDR6,2406:840:fefe::/48,no-resolve
    - IP-CIDR6,2406:840:ff00::/43,no-resolve
    - IP-CIDR6,2406:840:ff80::/43,no-resolve
    - IP-CIDR6,2406:1080::/48,no-resolve
@@ -9354,8 +9356,7 @@ payload:
    - IP-CIDR6,2a13:a5c3:ff50::/44,no-resolve
    - IP-CIDR6,2a13:a5c5::/48,no-resolve
    - IP-CIDR6,2a13:aac4:f000::/44,no-resolve
-   - IP-CIDR6,2a13:b487:1200::/44,no-resolve
-   - IP-CIDR6,2a13:b487:1220::/43,no-resolve
+   - IP-CIDR6,2a13:b487:1200::/42,no-resolve
    - IP-CIDR6,2a13:e5c0:ee02::/48,no-resolve
    - IP-CIDR6,2a14:5f04::/30,no-resolve
    - IP-CIDR6,2a14:67c1:b500::/40,no-resolve

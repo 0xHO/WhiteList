@@ -3,12 +3,9 @@
 # raw: https://raw.githubusercontent.com/0xHO/WhiteList/assets/service/apple.yaml
 # raw: https://cdn.jsdelivr.net/gh/0xHO/WhiteList@assets/service/apple.yaml
 # raw: https://ghproxy.com/https://raw.githubusercontent.com/0xHO/WhiteList/assets/service/apple.yaml
-# Update: Mon Nov 30 10:09:35 CST 2026
+# Update: Tue Dec  1 17:32:26 CST 2026
 payload:
    # ------ apple ------>
-   - DOMAIN,apple.com.akadns.net
-   - DOMAIN,configuration-lb.ls-apple.com.akadns.net
-   - DOMAIN,push-apple.com.akadns.net
    - DOMAIN-SUFFIX,apple
    - DOMAIN-SUFFIX,apple.ae
    - DOMAIN-SUFFIX,apple.at
@@ -649,7 +646,14 @@ payload:
    - DOMAIN-SUFFIX,xn--hxtr4rozx.xn--czr694b
    - DOMAIN-SUFFIX,xn--kput3imi374g.xn--hxt814e
    - DOMAIN-SUFFIX,xn--ruq8a011kt6y.xn--hxt814e
+   - DOMAIN-SUFFIX,apple-support.akadns.net
+   - DOMAIN-SUFFIX,apple.com.akadns.net
+   - DOMAIN-SUFFIX,apple.com.edgekey.net
+   - DOMAIN-SUFFIX,cdn-apple.com.akadns.net
    - DOMAIN-SUFFIX,courier-push-apple.com.akadns.net
+   - DOMAIN-SUFFIX,ls-apple.com.akadns.net
+   - DOMAIN-SUFFIX,origin-apple.com.akadns.net
+   - DOMAIN-SUFFIX,push-apple.com.akadns.net
    # ------ apple-dev ------>
    - DOMAIN,notary-submissions-prod.s3-accelerate.amazonaws.com
    - DOMAIN,notary-submissions-prod.s3.us-west-2.amazonaws.com
@@ -1315,7 +1319,6 @@ payload:
    - DOMAIN-SUFFIX,vipbeatsbydre.com
    - DOMAIN-SUFFIX,yourmonsterbeats.com
    # ------ icloud ------>
-   - DOMAIN,www-cdn.icloud.com.akadns.net
    - DOMAIN-SUFFIX,applemx-icloud.com
    - DOMAIN-SUFFIX,icloud-content.com
    - DOMAIN-SUFFIX,icloud-isupport.com
@@ -1360,6 +1363,8 @@ payload:
    - DOMAIN-SUFFIX,myicloud.net
    - DOMAIN-SUFFIX,mylcloud.net
    - DOMAIN-SUFFIX,wwwicloud.com
+   - DOMAIN-SUFFIX,icloud.com.akadns.net
+   - DOMAIN-SUFFIX,icloud.com.edgekey.net
    # ------ icloudprivaterelay ------>
    - DOMAIN-SUFFIX,mask-api.icloud.com
    - DOMAIN-SUFFIX,mask-h2.icloud.com
@@ -1414,7 +1419,6 @@ payload:
    - DOMAIN-SUFFIX,itunes-apple.com.akadns.net
    - DOMAIN-SUFFIX,itunes.apple.com
    # ------ icloud ------>
-   - DOMAIN,www-cdn.icloud.com.akadns.net
    - DOMAIN-SUFFIX,applemx-icloud.com
    - DOMAIN-SUFFIX,icloud-content.com
    - DOMAIN-SUFFIX,icloud-isupport.com
@@ -1459,6 +1463,8 @@ payload:
    - DOMAIN-SUFFIX,myicloud.net
    - DOMAIN-SUFFIX,mylcloud.net
    - DOMAIN-SUFFIX,wwwicloud.com
+   - DOMAIN-SUFFIX,icloud.com.akadns.net
+   - DOMAIN-SUFFIX,icloud.com.edgekey.net
    # ------ icloudprivaterelay ------>
    - DOMAIN-SUFFIX,mask-api.icloud.com
    - DOMAIN-SUFFIX,mask-h2.icloud.com

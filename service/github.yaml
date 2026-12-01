@@ -3,7 +3,7 @@
 # raw: https://raw.githubusercontent.com/0xHO/WhiteList/assets/service/github.yaml
 # raw: https://cdn.jsdelivr.net/gh/0xHO/WhiteList@assets/service/github.yaml
 # raw: https://ghproxy.com/https://raw.githubusercontent.com/0xHO/WhiteList/assets/service/github.yaml
-# Update: Mon Nov 30 10:09:48 CST 2026
+# Update: Tue Dec  1 17:32:38 CST 2026
 payload:
    # ------ github ------>
    - DOMAIN,github-api.arkoselabs.com
