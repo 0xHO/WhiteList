@@ -3,7 +3,7 @@
 # raw: https://raw.githubusercontent.com/0xHO/WhiteList/assets/service/games.yaml
 # raw: https://cdn.jsdelivr.net/gh/0xHO/WhiteList@assets/service/games.yaml
 # raw: https://ghproxy.com/https://raw.githubusercontent.com/0xHO/WhiteList/assets/service/games.yaml
-# Update: Tue Dec  1 17:32:26 CST 2026
+# Update: Thu Dec  3 00:22:36 CST 2026
 payload:
    # ------ category-games ------>
    # ------ category-games-cn ------>
@@ -28,11 +28,17 @@ payload:
    - DOMAIN-SUFFIX,happyelements.com
    - DOMAIN-SUFFIX,leyuansu.com
    - DOMAIN-SUFFIX,heavenlywind.cc
+   - DOMAIN-SUFFIX,123u.com
+   - DOMAIN-SUFFIX,huanle.com
+   - DOMAIN-SUFFIX,juwan.com
+   - DOMAIN-SUFFIX,ku25.com
    - DOMAIN-SUFFIX,laohu.com
    - DOMAIN-SUFFIX,wanmei.com
    - DOMAIN-SUFFIX,wmupd.com
+   - DOMAIN-SUFFIX,lezi.com
    - DOMAIN-SUFFIX,ledu.com
    - DOMAIN-SUFFIX,longtugame.com
+   - DOMAIN-SUFFIX,lovengame.com
    - DOMAIN-SUFFIX,morefreegame.com
    - DOMAIN-SUFFIX,tuyoo.com
    - DOMAIN-SUFFIX,papegames.com
@@ -48,9 +54,13 @@ payload:
    - DOMAIN-SUFFIX,tgk-wcaime.wahlap.com
    - DOMAIN-SUFFIX,maimai.wahlap.com
    - DOMAIN-SUFFIX,chunithm.wahlap.com
+   - DOMAIN-SUFFIX,7road.com
+   - DOMAIN-SUFFIX,wan.com
    - DOMAIN-SUFFIX,winegame.net
    - DOMAIN-SUFFIX,wo1wan.com
    - DOMAIN-SUFFIX,ycgame.com
+   - DOMAIN-SUFFIX,zt-g.com
+   - DOMAIN-SUFFIX,ztgame.com
    # ------ 4399 ------>
    - DOMAIN-SUFFIX,3304399.com
    - DOMAIN-SUFFIX,3304399.net
@@ -274,6 +284,7 @@ payload:
    - DOMAIN-SUFFIX,sanguosha.com
    - DOMAIN-SUFFIX,xhlsgs.com
    - DOMAIN-SUFFIX,xinwuji.com
+   - DOMAIN-SUFFIX,yokagames.com
    - DOMAIN-SUFFIX,yokaverse.com
    - DOMAIN-SUFFIX,zhuoyou.com
    # ------ category-games-!cn ------>
