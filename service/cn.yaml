@@ -2,7 +2,7 @@
 # raw: https://raw.githubusercontent.com/0xHO/WhiteList/assets/service/cn.yaml
 # raw: https://cdn.jsdelivr.net/gh/0xHO/WhiteList@assets/service/cn.yaml
 # raw: https://ghproxy.com/https://raw.githubusercontent.com/0xHO/WhiteList/assets/service/cn.yaml
-# Update: Thu Dec  3 00:22:39 CST 2026
+# Update: Fri Dec  4 04:41:23 CST 2026
 payload:
    # ------ geolocation-cn ------>
    - DOMAIN,api.blipsandchitz.me
@@ -23,6 +23,7 @@ payload:
    - DOMAIN-SUFFIX,dulupay.com
    - DOMAIN-SUFFIX,heepay.com
    - DOMAIN-SUFFIX,helipay.com
+   - DOMAIN-SUFFIX,hmhpay.com
    - DOMAIN-SUFFIX,hnapay.com
    - DOMAIN-SUFFIX,hsqh.net
    - DOMAIN-SUFFIX,iboxpay.com
@@ -221,6 +222,7 @@ payload:
    - DOMAIN-SUFFIX,xyxy.net
    - DOMAIN-SUFFIX,yayi360.com
    - DOMAIN-SUFFIX,zhongliujie.com
+   - DOMAIN-SUFFIX,96225.com
    - DOMAIN-SUFFIX,acftu.org
    - DOMAIN-SUFFIX,bigdatacq.com
    - DOMAIN-SUFFIX,cqdcg.com
@@ -247,19 +249,30 @@ payload:
    - DOMAIN-SUFFIX,urumqi-air.com
    - DOMAIN-SUFFIX,xiamenair.com
    - DOMAIN-SUFFIX,bjsubway.com
+   - DOMAIN-SUFFIX,fmetro.net
+   - DOMAIN-SUFFIX,fzmtr.com
    - DOMAIN-SUFFIX,gzmtr.cc
    - DOMAIN-SUFFIX,gzmtr.com
    - DOMAIN-SUFFIX,gzmtrticket.com
    - DOMAIN-SUFFIX,yoyoticket.com
+   - DOMAIN-SUFFIX,hzmetro.com
+   - DOMAIN-SUFFIX,hzmetro.net
+   - DOMAIN-SUFFIX,xn--ces58mzziik1c.com
+   - DOMAIN-SUFFIX,i-amtr.com
+   - DOMAIN-SUFFIX,xmgdjt.net
    - DOMAIN-SUFFIX,shmetro.com
    - DOMAIN-SUFFIX,shenzhenmc.com
    - DOMAIN-SUFFIX,szmc.net
+   - DOMAIN-SUFFIX,szlhtram.com
+   - DOMAIN-SUFFIX,cyctapp.com
+   - DOMAIN-SUFFIX,gzyct.com
    - DOMAIN-SUFFIX,gdpass.com
    - DOMAIN-SUFFIX,lingnanpass.com
    - DOMAIN-SUFFIX,ruubypay.com
    - DOMAIN-SUFFIX,sctcd.com
    - DOMAIN-SUFFIX,sptcc.com
    - DOMAIN-SUFFIX,shenzhentong.com
+   - DOMAIN-SUFFIX,xmecard.com
    - DOMAIN-SUFFIX,snowballtech.com
    - DOMAIN-SUFFIX,umetrip.com
    - DOMAIN-SUFFIX,variflight.com
@@ -6735,7 +6748,6 @@ payload:
    # ------ qihoo360 ------>
    - DOMAIN-SUFFIX,anquan
    - DOMAIN-SUFFIX,shouji
-   - DOMAIN-SUFFIX,xihuan
    - DOMAIN-SUFFIX,yun
    - DOMAIN-SUFFIX,360.com
    - DOMAIN-SUFFIX,360.net
