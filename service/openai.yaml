@@ -3,7 +3,7 @@
 # raw: https://raw.githubusercontent.com/0xHO/WhiteList/assets/service/openai.yaml
 # raw: https://cdn.jsdelivr.net/gh/0xHO/WhiteList@assets/service/openai.yaml
 # raw: https://ghproxy.com/https://raw.githubusercontent.com/0xHO/WhiteList/assets/service/openai.yaml
-# Update: Fri Dec  4 04:41:20 CST 2026
+# Update: Sat Dec  5 10:37:28 CST 2026
 payload:
    # ------ openai ------>
    - DOMAIN,openaiapi-site.azureedge.net
@@ -21,6 +21,8 @@ payload:
    - DOMAIN-SUFFIX,oaiusercontent.com
    - DOMAIN-SUFFIX,openai.com
    - DOMAIN-SUFFIX,openai.org
+   - DOMAIN-SUFFIX,openaimerge.com
+   - DOMAIN-SUFFIX,searchgpt.com
    - DOMAIN-SUFFIX,sora.com
    - DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
    - DOMAIN-SUFFIX,chatgpt.livekit.cloud
