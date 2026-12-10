@@ -2,7 +2,7 @@
 # raw: https://raw.githubusercontent.com/0xHO/WhiteList/assets/service/cn.yaml
 # raw: https://cdn.jsdelivr.net/gh/0xHO/WhiteList@assets/service/cn.yaml
 # raw: https://ghproxy.com/https://raw.githubusercontent.com/0xHO/WhiteList/assets/service/cn.yaml
-# Update: Wed Dec  9 12:59:51 CST 2026
+# Update: Thu Dec 10 16:59:29 CST 2026
 payload:
    # ------ geolocation-cn ------>
    - DOMAIN,api.blipsandchitz.me
@@ -2509,6 +2509,7 @@ payload:
    - DOMAIN-SUFFIX,wtzw.com
    # ------ qingtingfm ------>
    - DOMAIN-SUFFIX,qingting.fm
+   - DOMAIN-SUFFIX,qingtingfm.com
    # ------ sakurafrp ------>
    - DOMAIN-SUFFIX,13a.com
    - DOMAIN-SUFFIX,natfrp.com
@@ -4564,8 +4565,6 @@ payload:
    - DOMAIN-SUFFIX,qianwen.aliyun.com
    - DOMAIN-SUFFIX,qianwen.com
    - DOMAIN-SUFFIX,qianwenai.com
-   - DOMAIN-SUFFIX,qwen.ai
-   - DOMAIN-SUFFIX,qwenlm.ai
    - DOMAIN-SUFFIX,tongyi.aliyun.com
    - DOMAIN-SUFFIX,tongyi.com
    - DOMAIN-SUFFIX,antafu.com
