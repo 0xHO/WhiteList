@@ -4,7 +4,7 @@
 # raw: https://raw.githubusercontent.com/0xHO/WhiteList/assets/service/gfwlist.yaml
 # raw: https://cdn.jsdelivr.net/gh/0xHO/WhiteList@assets/service/gfwlist.yaml
 # raw: https://ghproxy.com/https://raw.githubusercontent.com/0xHO/WhiteList/assets/service/gfwlist.yaml
-# Update: 2026-12-10 16:59:09
+# Update: 2026-12-11 18:34:18
 payload:
    - DOMAIN-SUFFIX,000webhost.com
    - DOMAIN-SUFFIX,1-apple.com.tw
@@ -515,6 +515,7 @@ payload:
    - DOMAIN-SUFFIX,business.page
    - DOMAIN-SUFFIX,businessinsider.com
    - DOMAIN-SUFFIX,businesstoday.com.tw
+   - DOMAIN-SUFFIX,buygpt.pro
    - DOMAIN-SUFFIX,buzzorange.com
    - DOMAIN-SUFFIX,buzzsprout.com
    - DOMAIN-SUFFIX,bvpn.com
@@ -742,6 +743,7 @@ payload:
    - DOMAIN-SUFFIX,codeskulptor.org
    - DOMAIN-SUFFIX,cofacts.tw
    - DOMAIN-SUFFIX,coffeemanga.to
+   - DOMAIN-SUFFIX,cohere.com
    - DOMAIN-SUFFIX,coinbase.com
    - DOMAIN-SUFFIX,coinbene.com
    - DOMAIN-SUFFIX,coinex.com
