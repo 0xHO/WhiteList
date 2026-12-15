@@ -3,7 +3,7 @@
 # raw: https://raw.githubusercontent.com/0xHO/WhiteList/assets/service/youtube.yaml
 # raw: https://cdn.jsdelivr.net/gh/0xHO/WhiteList@assets/service/youtube.yaml
 # raw: https://ghproxy.com/https://raw.githubusercontent.com/0xHO/WhiteList/assets/service/youtube.yaml
-# Update: Mon Dec 14 17:06:04 CST 2026
+# Update: Tue Dec 15 23:05:03 CST 2026
 payload:
    # ------ youtube ------>
    - DOMAIN,yt3.googleusercontent.com
@@ -13,6 +13,7 @@ payload:
    - DOMAIN-SUFFIX,wide-youtube.l.google.com
    - DOMAIN-SUFFIX,withyoutube.com
    - DOMAIN-SUFFIX,youtu.be
+   - DOMAIN-SUFFIX,youtube-3rd-party.com
    - DOMAIN-SUFFIX,youtube-nocookie.com
    - DOMAIN-SUFFIX,youtube-ui.l.google.com
    - DOMAIN-SUFFIX,youtube.ae

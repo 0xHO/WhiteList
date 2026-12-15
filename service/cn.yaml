@@ -2,7 +2,7 @@
 # raw: https://raw.githubusercontent.com/0xHO/WhiteList/assets/service/cn.yaml
 # raw: https://cdn.jsdelivr.net/gh/0xHO/WhiteList@assets/service/cn.yaml
 # raw: https://ghproxy.com/https://raw.githubusercontent.com/0xHO/WhiteList/assets/service/cn.yaml
-# Update: Mon Dec 14 17:05:55 CST 2026
+# Update: Tue Dec 15 23:04:52 CST 2026
 payload:
    # ------ geolocation-cn ------>
    - DOMAIN,api.blipsandchitz.me
@@ -604,7 +604,6 @@ payload:
    - DOMAIN-SUFFIX,84399.com
    - DOMAIN-SUFFIX,885.com
    - DOMAIN-SUFFIX,8m2.net
-   - DOMAIN-SUFFIX,900.la
    - DOMAIN-SUFFIX,900cha.com
    - DOMAIN-SUFFIX,917.com
    - DOMAIN-SUFFIX,91danji.com
@@ -4793,7 +4792,6 @@ payload:
    - DOMAIN-SUFFIX,anxia.com
    - DOMAIN-SUFFIX,sq.cc
    # ------ aliyun-drive ------>
-   - DOMAIN-SUFFIX,alicloudccp.com
    - DOMAIN-SUFFIX,alipan.com
    - DOMAIN-SUFFIX,aliyundrive.cloud
    - DOMAIN-SUFFIX,aliyundrive.com
@@ -5198,6 +5196,7 @@ payload:
    - DOMAIN-SUFFIX,alibabadns.com
    - DOMAIN-SUFFIX,alicdn.com
    - DOMAIN-SUFFIX,alicloudapi.com
+   - DOMAIN-SUFFIX,alicloudccp.com
    - DOMAIN-SUFFIX,alidayu.com
    - DOMAIN-SUFFIX,alidns.com
    - DOMAIN-SUFFIX,aligfwaf.com
@@ -5276,7 +5275,6 @@ payload:
    - DOMAIN-SUFFIX,oss-us-west-1.aliyuncs.com
    - DOMAIN-SUFFIX,registry.aliyuncs.com
    # ------ aliyun-drive ------>
-   - DOMAIN-SUFFIX,alicloudccp.com
    - DOMAIN-SUFFIX,alipan.com
    - DOMAIN-SUFFIX,aliyundrive.cloud
    - DOMAIN-SUFFIX,aliyundrive.com
