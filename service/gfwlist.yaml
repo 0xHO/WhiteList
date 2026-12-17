@@ -4,7 +4,7 @@
 # raw: https://raw.githubusercontent.com/0xHO/WhiteList/assets/service/gfwlist.yaml
 # raw: https://cdn.jsdelivr.net/gh/0xHO/WhiteList@assets/service/gfwlist.yaml
 # raw: https://ghproxy.com/https://raw.githubusercontent.com/0xHO/WhiteList/assets/service/gfwlist.yaml
-# Update: 2026-12-17 09:34:07
+# Update: 2026-12-18 07:49:55
 payload:
    - DOMAIN-SUFFIX,000webhost.com
    - DOMAIN-SUFFIX,1-apple.com.tw
@@ -2362,6 +2362,7 @@ payload:
    - DOMAIN-SUFFIX,mobatek.net
    - DOMAIN-SUFFIX,mobile01.com
    - DOMAIN-SUFFIX,mobileways.de
+   - DOMAIN-SUFFIX,mobilism.org
    - DOMAIN-SUFFIX,mod.io
    - DOMAIN-SUFFIX,modernchinastudies.org
    - DOMAIN-SUFFIX,moeerolibrary.com
