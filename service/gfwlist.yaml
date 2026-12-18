@@ -4,7 +4,7 @@
 # raw: https://raw.githubusercontent.com/0xHO/WhiteList/assets/service/gfwlist.yaml
 # raw: https://cdn.jsdelivr.net/gh/0xHO/WhiteList@assets/service/gfwlist.yaml
 # raw: https://ghproxy.com/https://raw.githubusercontent.com/0xHO/WhiteList/assets/service/gfwlist.yaml
-# Update: 2026-12-18 07:49:55
+# Update: 2026-12-19 07:51:08
 payload:
    - DOMAIN-SUFFIX,000webhost.com
    - DOMAIN-SUFFIX,1-apple.com.tw
@@ -1005,6 +1005,7 @@ payload:
    - DOMAIN-SUFFIX,eesti.ee
    - DOMAIN-SUFFIX,eevpn.com
    - DOMAIN-SUFFIX,efksoft.com
+   - DOMAIN-SUFFIX,ehgt.org
    - DOMAIN-SUFFIX,eic-av.com
    - DOMAIN-SUFFIX,eireinikotaerukai.com
    - DOMAIN-SUFFIX,eksisozluk.com
@@ -1969,6 +1970,7 @@ payload:
    - DOMAIN-SUFFIX,itemfix.com
    - DOMAIN-SUFFIX,itiger.com
    - DOMAIN-SUFFIX,itigerup.com
+   - DOMAIN-SUFFIX,itsacg.com
    - DOMAIN-SUFFIX,itshidden.com
    - DOMAIN-SUFFIX,iuhrdf.org
    - DOMAIN-SUFFIX,ivacy.com
@@ -2510,6 +2512,7 @@ payload:
    - DOMAIN-SUFFIX,nfscofficial.com
    - DOMAIN-SUFFIX,nftstorage.link
    - DOMAIN-SUFFIX,nga.mil
+   - DOMAIN-SUFFIX,nhentai.com
    - DOMAIN-SUFFIX,nhentai.net
    - DOMAIN-SUFFIX,nic.cz.cc
    - DOMAIN-SUFFIX,nic.gov
