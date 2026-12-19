@@ -2,7 +2,7 @@
 # raw: https://raw.githubusercontent.com/0xHO/WhiteList/assets/service/cn.yaml
 # raw: https://cdn.jsdelivr.net/gh/0xHO/WhiteList@assets/service/cn.yaml
 # raw: https://ghproxy.com/https://raw.githubusercontent.com/0xHO/WhiteList/assets/service/cn.yaml
-# Update: Sat Dec 19 07:51:22 CST 2026
+# Update: Sun Dec 20 07:26:19 CST 2026
 payload:
    # ------ geolocation-cn ------>
    - DOMAIN,api.blipsandchitz.me
@@ -327,6 +327,8 @@ payload:
    - DOMAIN-SUFFIX,megvii.com
    - DOMAIN-SUFFIX,filmorigin.com
    - DOMAIN-SUFFIX,finclip.com
+   - DOMAIN-SUFFIX,flashcat.cloud
+   - DOMAIN-SUFFIX,flashduty.com
    - DOMAIN-SUFFIX,foundertype.com
    - DOMAIN-SUFFIX,fxbaogao.com
    - DOMAIN-SUFFIX,gongxiangjizhang.com
