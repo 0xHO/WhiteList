@@ -2,7 +2,7 @@
 # raw: https://raw.githubusercontent.com/0xHO/WhiteList/assets/service/cn.yaml
 # raw: https://cdn.jsdelivr.net/gh/0xHO/WhiteList@assets/service/cn.yaml
 # raw: https://ghproxy.com/https://raw.githubusercontent.com/0xHO/WhiteList/assets/service/cn.yaml
-# Update: Sun Dec 20 07:26:19 CST 2026
+# Update: Mon Dec 21 07:48:08 CST 2026
 payload:
    # ------ geolocation-cn ------>
    - DOMAIN,api.blipsandchitz.me
@@ -4571,8 +4571,9 @@ payload:
    - DOMAIN-SUFFIX,tongyi.com
    - DOMAIN-SUFFIX,antafu.com
    - DOMAIN-SUFFIX,antaq.com
-   - DOMAIN-SUFFIX,yiyan.baidu.com
+   - DOMAIN-SUFFIX,wenxin.baidu.com
    - DOMAIN-SUFFIX,appmiaoda.com
+   - DOMAIN-SUFFIX,faxingbao.com
    - DOMAIN-SUFFIX,mcpworld.com
    - DOMAIN-SUFFIX,z.ai
    - DOMAIN-SUFFIX,zhipucn.com
@@ -4584,13 +4585,13 @@ payload:
    - DOMAIN-SUFFIX,chatterflycdn.com
    - DOMAIN-SUFFIX,workbuddy.host
    - DOMAIN-SUFFIX,hunyuan.tencent.com
+   - DOMAIN-SUFFIX,marvis.qq.com
    - DOMAIN-SUFFIX,yuanbao.tencent.com
    - DOMAIN-SUFFIX,yuanqi.tencent.com
    - DOMAIN-SUFFIX,baichuan-ai.com
    - DOMAIN-SUFFIX,nia-teams.com
    - DOMAIN-SUFFIX,namiso.com
    - DOMAIN-SUFFIX,miaoyanai.com
-   - DOMAIN-SUFFIX,faxingbao.com
    - DOMAIN-SUFFIX,kechuangai.com
    - DOMAIN-SUFFIX,kling-ai.com
    - DOMAIN-SUFFIX,klingai.com
@@ -4613,6 +4614,8 @@ payload:
    - DOMAIN-SUFFIX,favonis.com
    - DOMAIN-SUFFIX,favonis.space
    - DOMAIN-SUFFIX,ai-indeed.com
+   - DOMAIN-SUFFIX,stepfun.com
+   - DOMAIN-SUFFIX,unisound.com
    # ------ askdiandian ------>
    - DOMAIN-SUFFIX,askdiandian.com
    - DOMAIN-SUFFIX,diandianlife.top
@@ -4651,6 +4654,8 @@ payload:
    - DOMAIN-SUFFIX,trae.guru
    # ------ xiaomi-ai ------>
    - DOMAIN-SUFFIX,miaibox.com
+   - DOMAIN-SUFFIX,mimo.mi.com
+   - DOMAIN-SUFFIX,mimo.xiaomi.com
    - DOMAIN-SUFFIX,xiaoaiassist.com
    - DOMAIN-SUFFIX,xiaomimimo.com
    # ------ category-collaborate-cn ------>
@@ -7425,6 +7430,8 @@ payload:
    - DOMAIN-SUFFIX,global.market.xiaomi.com
    # ------ xiaomi-ai ------>
    - DOMAIN-SUFFIX,miaibox.com
+   - DOMAIN-SUFFIX,mimo.mi.com
+   - DOMAIN-SUFFIX,mimo.xiaomi.com
    - DOMAIN-SUFFIX,xiaoaiassist.com
    - DOMAIN-SUFFIX,xiaomimimo.com
    # ------ xiaomi-iot ------>

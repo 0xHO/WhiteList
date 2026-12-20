@@ -3,7 +3,7 @@
 # raw: https://raw.githubusercontent.com/0xHO/WhiteList/assets/service/microsoft.yaml
 # raw: https://cdn.jsdelivr.net/gh/0xHO/WhiteList@assets/service/microsoft.yaml
 # raw: https://ghproxy.com/https://raw.githubusercontent.com/0xHO/WhiteList/assets/service/microsoft.yaml
-# Update: Sun Dec 20 07:26:15 CST 2026
+# Update: Mon Dec 21 07:48:05 CST 2026
 payload:
    # ------ microsoft ------>
    - DOMAIN,aurora-customization-usw2.lithium.com
