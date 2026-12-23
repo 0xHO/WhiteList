@@ -3,7 +3,7 @@
 # raw: https://raw.githubusercontent.com/0xHO/WhiteList/assets/service/apple.yaml
 # raw: https://cdn.jsdelivr.net/gh/0xHO/WhiteList@assets/service/apple.yaml
 # raw: https://ghproxy.com/https://raw.githubusercontent.com/0xHO/WhiteList/assets/service/apple.yaml
-# Update: Tue Dec 22 10:21:20 CST 2026
+# Update: Wed Dec 23 08:41:38 CST 2026
 payload:
    # ------ apple ------>
    - DOMAIN-SUFFIX,apple
