@@ -3,7 +3,7 @@
 # raw: https://raw.githubusercontent.com/0xHO/WhiteList/assets/service/category-public-tracker.yaml
 # raw: https://cdn.jsdelivr.net/gh/0xHO/WhiteList@assets/service/category-public-tracker.yaml
 # raw: https://ghproxy.com/https://raw.githubusercontent.com/0xHO/WhiteList/assets/service/category-public-tracker.yaml
-# Update: Wed Dec 23 08:41:51 CST 2026
+# Update: Thu Dec 24 08:43:24 CST 2026
 payload:
    # ------ category-public-tracker ------>
    - DOMAIN,0d.kebhana.mx
@@ -194,6 +194,13 @@ payload:
    - DOMAIN,ttk2.nbaonlineservice.com
    - DOMAIN,udp-tracker.shittyurl.org
    - DOMAIN,xtremewrestlingtorrents.net
+   - DOMAIN,dht.ftorrent.com
+   - DOMAIN,dht.libtorrent.org
+   - DOMAIN,dht.transmissionbt.com
+   - DOMAIN,dht.wifi.pps.univ-paris-diderot.fr
+   - DOMAIN,router.bittorrent.com
+   - DOMAIN,router.bt.ouinet.work
+   - DOMAIN,router.utorrent.com
    - DOMAIN-SUFFIX,004430.xyz
    - DOMAIN-SUFFIX,0123456789nonexistent.com
    - DOMAIN-SUFFIX,213891.xyz
