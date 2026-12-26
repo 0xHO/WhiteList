@@ -4,7 +4,7 @@
 # raw: https://raw.githubusercontent.com/0xHO/WhiteList/assets/service/gfwlist.yaml
 # raw: https://cdn.jsdelivr.net/gh/0xHO/WhiteList@assets/service/gfwlist.yaml
 # raw: https://ghproxy.com/https://raw.githubusercontent.com/0xHO/WhiteList/assets/service/gfwlist.yaml
-# Update: 2026-12-25 08:37:56
+# Update: 2026-12-26 08:29:17
 payload:
    - DOMAIN-SUFFIX,000webhost.com
    - DOMAIN-SUFFIX,1-apple.com.tw
@@ -3849,6 +3849,7 @@ payload:
    - DOMAIN-SUFFIX,weights.com
    - DOMAIN-SUFFIX,weijingsheng.org
    - DOMAIN-SUFFIX,weiming.info
+   - DOMAIN-SUFFIX,welib.gl
    - DOMAIN-SUFFIX,welt.de
    - DOMAIN-SUFFIX,wengewang.org
    - DOMAIN-SUFFIX,wenxuecity.com
